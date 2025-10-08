@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Patel | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #f9f9f9, #e9ecef);
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255,255,255,0.9);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+      animation: slideDown 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      color: #0078ff;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #0078ff;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      color: #0078ff;
+      animation: slideUp 1.2s ease;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    .typing {
+      color: #0078ff;
+      font-weight: 600;
+      border-right: 3px solid #0078ff;
+      display: inline-block;
+      overflow: hidden;
+      white-space: nowrap;
+      animation: typing 3s steps(20) infinite alternate, blink 0.6s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 220px; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .btn {
+      margin-top: 30px;
+      padding: 12px 28px;
+      background: #0078ff;
+      color: #fff;
+      border: none;
+      border-radius: 25px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #0078ff;
+    }
+
+    section {
+      padding: 100px 10%;
+    }
+
+    .about, .projects, .contact {
+      animation: fadeIn 2s ease;
+    }
+
+    .about h2, .projects h2, .contact h2 {
+      color: #0078ff;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .projects .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .projects .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #f8f9fa;
+      color: #777;
+      border-top: 1px solid #ddd;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(100px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-100px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mayank Patel</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hello, I'm <span style="color:#000;">Mayank Patel</span></h2>
+    <p class="typing">Web Developer | Designer | Creator</p>
+    <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Get in Touch
+    </button>
+  </section>
+
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I’m a passionate web developer focused on building clean, professional, and responsive designs.
+      My goal is to craft user-friendly websites that look great and perform smoothly across all devices.
+    </p>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>A professional website showcasing my work and skills with smooth animations.</p>
+    </div>
+    <div class="card">
+      <h3>💼 Business Landing Page</h3>
+      <p>Responsive business site built with a clean, modern layout.</p>
+    </div>
+    <div class="card">
+      <h3>🎨 Creative Showcase</h3>
+      <p>Minimalistic project gallery with hover effects and fluid transitions.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>📧 Email: <a href="mprdx24@gmail.com" style="color:#0078ff;">mprdx24@gmail.com</a></p>
+    <p>📱 Phone: +91 7260845005</p>
+  </section>
+
+  <footer>
+    © 2025 Mayank Patel | Professional Portfolio
+  </footer>
+
+</body>
+</html>
